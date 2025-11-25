@@ -16,7 +16,7 @@ bl_info = {
     "description": "此插件的作用是读取目标uv的顶点法线，计算成平滑发现后，通过八面体压缩算法存入新的UV中，注意使用时要解压",#插件描述，写在书引号内
     "warning": "警告：此插件在3.6.14中开发，较低版本可能无法使用，",#警告，不写
     "doc_url": "[documentation url]",#放插件的在线文档链接
-    "tracker_url": "[contact email]",
+    "tracker_url": "[contact email]",#测试仓库
     "support": "COMMUNITY",
     "category": "3D View"
 }
